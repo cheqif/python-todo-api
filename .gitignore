@@ -1,0 +1,27 @@
+# 虚拟环境
+venv/
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+
+# 数据库文件
+*.db
+todo.db
+
+# Docker
+Dockerfile.*.tmp
+
+# macOS
+.DS_Store
+
+# 日志
+*.log
